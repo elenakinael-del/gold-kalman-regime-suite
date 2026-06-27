@@ -106,6 +106,3 @@ The Weber-Fechner scaling of financial deviations draws on the GoldPsychophysics
 ## Author
 
 **Elena Hysa**
-BSc Psychology · Diploma in Financial & Technical Analysis · CME Group Certified
-Independent Quantitative Researcher | COMEX Gold Futures
-[GitHub](https://github.com/elenakinael-del) · SSRN forthcoming
